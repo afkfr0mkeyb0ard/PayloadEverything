@@ -5898,8 +5898,12 @@ api/swagger.yml
 api_test
 api/user
 api/v1/
+api/v1/api-docs
 api/v1/trebuchet
 api/v2/
+api/v2/api-docs
+api/v3/
+api/v3/api-docs
 apiv2/
 apkretail
 apl
