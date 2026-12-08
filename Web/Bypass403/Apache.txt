@@ -10,3 +10,6 @@
 /;/admin/
 /admin/
 /admin/*
+/admin/..;/flag
+/admin.json
+%2fadmin%2f
